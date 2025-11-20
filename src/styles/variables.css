@@ -1,0 +1,8 @@
+:root {
+  --surface: #0f172a;
+  --surface-elevated: #111c36;
+  --text-primary: #f8fafc;
+  --text-secondary: #cbd5f5;
+  --text-muted: #94a3b8;
+  --border: rgba(148, 163, 184, 0.25);
+}

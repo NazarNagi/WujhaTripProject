@@ -1,0 +1,42 @@
+.home {
+  display: grid;
+  gap: 2rem;
+}
+
+.eyebrow {
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--text-muted);
+  font-size: 0.85rem;
+}
+
+h1 {
+  margin: 0.5rem 0;
+  font-size: clamp(2rem, 4vw, 3rem);
+}
+
+.lead {
+  max-width: 600px;
+  color: var(--text-secondary);
+}
+
+.status-card {
+  border: 1px solid var(--border);
+  border-radius: 1.25rem;
+  padding: 1.5rem;
+  background: var(--surface-elevated);
+  display: inline-flex;
+  flex-direction: column;
+  min-width: 240px;
+}
+
+.label {
+  margin: 0;
+  color: var(--text-muted);
+}
+
+.status {
+  margin: 0.5rem 0 0;
+  font-size: 1.25rem;
+  font-weight: 600;
+}
